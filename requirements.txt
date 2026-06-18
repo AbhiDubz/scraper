@@ -1,0 +1,5 @@
+python-dotenv
+requests
+trafilatura
+ddgs
+google-genai
