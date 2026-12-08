@@ -3,3 +3,5 @@ requests
 trafilatura
 ddgs
 google-genai
+fastapi
+uvicorn
